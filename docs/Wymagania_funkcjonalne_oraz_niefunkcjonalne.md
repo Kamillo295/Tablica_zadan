@@ -93,7 +93,7 @@ System odwzorowuje cykl życia zadania w ramach koła/zespołu projektowego z po
 **Kryteria akceptacji:**
 - [ ] Lider może wybrać dowolne zadanie w statusie `Blocked` i zapoznać się z opisem problemu dodanym przez wykonawcę.
 - [ ] Jeśli Lider uzna zadanie za wykonalne (wznowienie), jego status wraca do `In Progress`, umożliwiając dalszą realizację.
-- [ ] Jeśli Lider uzna zadanie za niewykonalne, wybiera anulowanie – zadanie otrzymuje status końcowy `Cancelled` i nie podlega już dalszej edycji.
+- [ ] Jeśli Lider uzna zadanie za niewykonalne - usuwa on dane zadanie i nie jest już ono widoczne.
 
 ---
 
