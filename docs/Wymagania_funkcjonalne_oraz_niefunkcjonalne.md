@@ -160,10 +160,8 @@ System odwzorowuje cykl życia zadania w ramach koła/zespołu projektowego z po
 
 ## 3. Wymagania niefunkcjonalne
 
-* **Technologia i przenośność:** Aplikacja zaimplementowana w języku C# na platformie .NET (zalecane .NET 10), bez zewnętrznych płatnych bibliotek, uruchamiana w standardowym terminalu (Windows, Linux, macOS).
 * **Integralność logiki biznesowej:** System wymusza wyłącznie przejścia opisane w macierzy statusów. Zadania w stanach końcowych `Done` muszą być trwale zablokowane przed dalszą zmianą statusu.
 * **Odporność na błędy i walidacja wejścia:** Wprowadzenie nieprawidłowych danych w konsoli (np. tekstu zamiast liczby, pustej wartości, nieistniejącego ID) nie może powodować awaryjnego zakończenia programu – aplikacja musi obsłużyć błąd, wyświetlić komunikat i pozwolić na ponowną próbę.
 * **Użyteczność:** Nawigacja oparta na prostym, numerowanym menu, przejrzyste czyszczenie ekranu między widokami (`Console.Clear()`), czytelne formatowanie tabelaryczne oraz wyróżnienie kluczowych statusów kolorami (np. `Blocked` – żółty/pomarańczowy, `Done` – zielony).
 * **Kontrola dostępu oparta na rolach:** Menu oraz warstwa logiki biznesowej muszą uniemożliwiać wywołanie akcji przypisanych do innej roli (np. Członek Koła nie może anulować ani zatwierdzać zadań, a Lider Projektu nie podejmuje zadań za wykonawcę).
 * **Wydajność:** Czas realizacji operacji w aplikacji (dodawanie, zmiana statusu, filtrowanie, zapis/odczyt JSON) powinien wynosić poniżej 200 ms przy zbiorze do 1000 zadań.
-* **Łatwość utrzymania i pracy grupowej:** Kod źródłowy podzielony na logiczne katalogi/moduły (np. `Models`, `Services`, `Storage`, `UI`), zgodny z konwencjami nazewniczymi C# i rozwijany w repozytorium Git z podziałem na gałęzie.
